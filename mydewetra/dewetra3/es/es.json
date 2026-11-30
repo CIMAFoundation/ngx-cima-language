@@ -125,6 +125,15 @@
   "DEWETRA3APP": {
     "ADD_TO_REPORT": "Agregar al informe",
     "ALL": "Todas",
+    "ALL_TOOLS": {
+      "EMPTY_CATALOG": "No hay herramientas disponibles para el dominio activo",
+      "FAVORITE": "Favorito",
+      "ICON_VIEW": "Vista de iconos",
+      "LIST_VIEW": "Vista de lista",
+      "LOAD_ERROR": "No se pueden cargar las herramientas",
+      "NO_RESULTS": "No se han encontrado herramientas",
+      "TITLE": "Todas las herramientas"
+    },
     "ALPHABETICAL_ORDER": "Orden alfabético",
     "ALWAYS_FULL_SCREEN": "Pantalla siempre completa",
     "APPLY": "Aplica",
@@ -507,10 +516,10 @@
           "EDIT_TITLE": "Editar la configuración de capas"
         },
         "FIELDS": {
-          "VARIABLE": "Variable",
           "ACCUMULATION": "Periodo de acumulación",
           "NAME": "Nombre",
-          "REFERENCE_TIME": "Hora de referencia"
+          "REFERENCE_TIME": "Hora de referencia",
+          "VARIABLE": "Variable"
         },
         "FILTER_LABEL": "Capas de filtro",
         "FILTER_PLACEHOLDER": "Búsqueda por nombre o descripción",
@@ -1399,6 +1408,7 @@
     "FDI_WORLD_(RISICO_WORLD)": "MUNDO FDI (RISICO_WORLD)",
     "FILIPO_TRAJECTORY": "Trayectoria de Filipo",
     "FLOOD-PROOFS_ITALIA_-_OSS__(TEMPO_DI_RITORNO)": "FP Italia Det. Oss. (Tiempo de regreso)",
+    "FLOOD-PROOFS_ITALIA_BECOME_-_OSS__(TEMPO_DI_RITORNO)": "FP Italia Become Oss. (Tiempo de regreso)",
     "FLOOD-PROOFS_ITALIA_DETERMINISTICO_-_OSSERVAZIONI": "FP Italia Det. Oss.",
     "FLOOD-PROOFS_ITALIA_HYDRO_SWING": "FP Italia Det. COLUMPIO",
     "FLOOD-PROOFS_ITALIA_PROBABILISTICO_-_MULTI_(FINO_A_2025/03/31)": "FP Italia MULTI (al 31 de marzo de 2020)",

@@ -125,6 +125,15 @@
   "DEWETRA3APP": {
     "ADD_TO_REPORT": "Aggiungi al Rapporto",
     "ALL": "Tutti",
+    "ALL_TOOLS": {
+      "EMPTY_CATALOG": "Nessuno strumento disponibile per il dominio attivo",
+      "FAVORITE": "Preferito",
+      "ICON_VIEW": "Vista a icone",
+      "LIST_VIEW": "Visualizzazione elenco",
+      "LOAD_ERROR": "Impossibile caricare gli strumenti",
+      "NO_RESULTS": "Nessun utensile trovato",
+      "TITLE": "Tutti gli strumenti"
+    },
     "ALPHABETICAL_ORDER": "Ordine Alfabetico",
     "ALWAYS_FULL_SCREEN": "Sempre a schermo intero",
     "APPLY": "Applica",
@@ -507,10 +516,10 @@
           "EDIT_TITLE": "Modifica la configurazione del layer"
         },
         "FIELDS": {
-          "VARIABLE": "Variabile",
           "ACCUMULATION": "Cumulata",
           "NAME": "Nome",
-          "REFERENCE_TIME": "Tempo di riferimento"
+          "REFERENCE_TIME": "Tempo di riferimento",
+          "VARIABLE": "Variabile"
         },
         "FILTER_LABEL": "Cerca layer",
         "FILTER_PLACEHOLDER": "Ricerca per nome o descrizione",

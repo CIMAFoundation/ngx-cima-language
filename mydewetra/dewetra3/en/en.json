@@ -125,6 +125,15 @@
   "DEWETRA3APP": {
     "ADD_TO_REPORT": "Add to Report",
     "ALL": "All",
+    "ALL_TOOLS": {
+      "EMPTY_CATALOG": "No tools available for the active domain",
+      "FAVORITE": "Favorite",
+      "ICON_VIEW": "Icon view",
+      "LIST_VIEW": "List view",
+      "LOAD_ERROR": "Unable to load tools",
+      "NO_RESULTS": "No tools found",
+      "TITLE": "All tools"
+    },
     "ALPHABETICAL_ORDER": "Alphabetical Order",
     "ALWAYS_FULL_SCREEN": "Always Full Screen",
     "APPLY": "Apply",
@@ -507,10 +516,10 @@
           "EDIT_TITLE": "Edit layer configuration"
         },
         "FIELDS": {
-          "VARIABLE": "Variable",
           "ACCUMULATION": "Accumulation period",
           "NAME": "Name",
-          "REFERENCE_TIME": "Reference time"
+          "REFERENCE_TIME": "Reference time",
+          "VARIABLE": "Variable"
         },
         "FILTER_LABEL": "Filter layers",
         "FILTER_PLACEHOLDER": "Search by name or description",
