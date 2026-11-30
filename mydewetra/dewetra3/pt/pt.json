@@ -507,10 +507,10 @@
           "EDIT_TITLE": "Editar configuração da camada"
         },
         "FIELDS": {
-          "": "Variável",
+          "VARIABLE": "Variável",
           "ACCUMULATION": "Período de acúmulo",
           "NAME": "Nome",
-          "REFERENVARIABLECE_TIME": "Hora de referência"
+          "REFERENCE_TIME": "Hora de referência"
         },
         "FILTER_LABEL": "Camadas de filtro",
         "FILTER_PLACEHOLDER": "Pesquisar por nome ou descrição",

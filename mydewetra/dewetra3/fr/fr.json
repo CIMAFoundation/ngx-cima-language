@@ -507,10 +507,10 @@
           "EDIT_TITLE": "Modifier la configuration des couches"
         },
         "FIELDS": {
-          "": "Variable",
+          "VARIABLE": "Variable",
           "ACCUMULATION": "Période d'accumulation",
           "NAME": "Nom",
-          "REFERENVARIABLECE_TIME": "Heure de référence"
+          "REFERENCE_TIME": "Heure de référence"
         },
         "FILTER_LABEL": "Couches filtrantes",
         "FILTER_PLACEHOLDER": "Recherche par nom ou description",

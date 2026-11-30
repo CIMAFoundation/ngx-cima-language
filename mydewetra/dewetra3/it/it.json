@@ -507,10 +507,10 @@
           "EDIT_TITLE": "Modifica la configurazione del layer"
         },
         "FIELDS": {
-          "": "Variabile",
+          "VARIABLE": "Variabile",
           "ACCUMULATION": "Cumulata",
           "NAME": "Nome",
-          "REFERENVARIABLECE_TIME": "Tempo di riferimento"
+          "REFERENCE_TIME": "Tempo di riferimento"
         },
         "FILTER_LABEL": "Cerca layer",
         "FILTER_PLACEHOLDER": "Ricerca per nome o descrizione",
@@ -1399,6 +1399,7 @@
     "FDI_WORLD_(RISICO_WORLD)": "MONDO FDI (RISICO_WORLD)",
     "FILIPO_TRAJECTORY": "Traiettoria di Filipo",
     "FLOOD-PROOFS_ITALIA_-_OSS__(TEMPO_DI_RITORNO)": "FP Italia Det. Oss. (Tempo di ritorno)",
+    "FLOOD-PROOFS_ITALIA_BECOME_-_OSS__(TEMPO_DI_RITORNO)": "FP Italia BeCoMe Oss. (Tempo di ritorno)",
     "FLOOD-PROOFS_ITALIA_DETERMINISTICO_-_OSSERVAZIONI": "FP Italia Det. Oss.",
     "FLOOD-PROOFS_ITALIA_HYDRO_SWING": "FP Italia Det. SWING",
     "FLOOD-PROOFS_ITALIA_PROBABILISTICO_-_MULTI_(FINO_A_2025/03/31)": "FP Italia MULTI (al 2025/03/31)",

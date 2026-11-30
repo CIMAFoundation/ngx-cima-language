@@ -507,10 +507,10 @@
           "EDIT_TITLE": "Editar la configuración de capas"
         },
         "FIELDS": {
-          "": "Variable",
+          "VARIABLE": "Variable",
           "ACCUMULATION": "Periodo de acumulación",
           "NAME": "Nombre",
-          "REFERENVARIABLECE_TIME": "Hora de referencia"
+          "REFERENCE_TIME": "Hora de referencia"
         },
         "FILTER_LABEL": "Capas de filtro",
         "FILTER_PLACEHOLDER": "Búsqueda por nombre o descripción",
