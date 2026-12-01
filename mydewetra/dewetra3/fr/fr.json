@@ -624,6 +624,7 @@
       "DEV": "DEV",
       "DISASTER_DATABASE": "Base de données des catastrophes",
       "DROUGHT": "Sécheresse",
+      "DROUGHT_INDICES": "Indices de sécheresse",
       "DUST": "Poussière",
       "EARTHQUAKES": "Séismes",
       "EMERGENCY_RESOURCES": "Ressources d'urgence",
