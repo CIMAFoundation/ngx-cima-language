@@ -2389,6 +2389,15 @@
   "SENTINEL_THRESHOLDS_EDITOR_DAMS": "Editor delle soglie delle dighe",
   "SENTINEL_THRESHOLDS_EDITOR_DAMS_FLOW": "Editor delle soglie | Dams Flow",
   "SENTINEL_THRESHOLDS_EDITOR_HYDRO": "Editor delle soglie idrologiche",
+  "SERIES_RAINFALL": {
+    "GTE_1": "≥ 1 mm",
+    "GTE_20": "≥ 20 mm",
+    "GTE_5": "≥ 5 mm",
+    "LAST_VALUE": "Precipitazioni (ultimo valore)",
+    "LEGEND": "Leggenda",
+    "LT_1": "< 1 mm",
+    "NO_DATA": "Nessun dato"
+  },
   "SERIES_TEMPERATURE": {
     "GTE_0": "≥ 0 °C",
     "GTE_10": "≥ 10 °C",

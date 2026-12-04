@@ -2389,6 +2389,15 @@
   "SENTINEL_THRESHOLDS_EDITOR_DAMS": "Barrages de l'éditeur Sentinel Thresholds",
   "SENTINEL_THRESHOLDS_EDITOR_DAMS_FLOW": "Éditeur de seuils Dams Flow",
   "SENTINEL_THRESHOLDS_EDITOR_HYDRO": "Éditeur de seuils Sentinel Hydro",
+  "SERIES_RAINFALL": {
+    "GTE_1": "≥ 1 mm",
+    "GTE_20": "≥ 20 mm",
+    "GTE_5": "≥ 5 mm",
+    "LAST_VALUE": "Pluviométrie (dernière valeur)",
+    "LEGEND": "Légende",
+    "LT_1": "< 1 mm",
+    "NO_DATA": "Aucune donnée"
+  },
   "SERIES_TEMPERATURE": {
     "GTE_0": "≥ 0 °C",
     "GTE_10": "≥ 10 °C",

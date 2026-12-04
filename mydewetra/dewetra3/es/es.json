@@ -2389,6 +2389,15 @@
   "SENTINEL_THRESHOLDS_EDITOR_DAMS": "Sentinel Thresholds Editor Presas",
   "SENTINEL_THRESHOLDS_EDITOR_DAMS_FLOW": "Editor de umbrales: Dams Flow",
   "SENTINEL_THRESHOLDS_EDITOR_HYDRO": "Sentinel Thresholds Editor Hydro",
+  "SERIES_RAINFALL": {
+    "GTE_1": "≥ 1 mm",
+    "GTE_20": "≥ 20 mm",
+    "GTE_5": "≥ 5 mm",
+    "LAST_VALUE": "Precipitaciones (último valor)",
+    "LEGEND": "Leyenda",
+    "LT_1": "< 1 mm",
+    "NO_DATA": "Sin datos"
+  },
   "SERIES_TEMPERATURE": {
     "GTE_0": "≥ 0 °C",
     "GTE_10": "≥ 10 °C",
