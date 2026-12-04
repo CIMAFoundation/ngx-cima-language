@@ -2389,6 +2389,16 @@
   "SENTINEL_THRESHOLDS_EDITOR_DAMS": "Barrages de l'éditeur Sentinel Thresholds",
   "SENTINEL_THRESHOLDS_EDITOR_DAMS_FLOW": "Éditeur de seuils Dams Flow",
   "SENTINEL_THRESHOLDS_EDITOR_HYDRO": "Éditeur de seuils Sentinel Hydro",
+  "SERIES_TEMPERATURE": {
+    "GTE_0": "≥ 0 °C",
+    "GTE_10": "≥ 10 °C",
+    "GTE_25": "≥ 25 °C",
+    "GTE_35": "≥ 35 °C",
+    "LAST_VALUE": "Température (dernière valeur)",
+    "LEGEND": "Légende",
+    "LT_0": "< 0 °C",
+    "NO_DATA": "Aucune donnée"
+  },
   "SFC_PRESSURE": "Pression Sfc",
   "SLEV": "Niveau de la mer",
   "SNOW_DEPTH": "HAUTEUR DE NEIGE",
