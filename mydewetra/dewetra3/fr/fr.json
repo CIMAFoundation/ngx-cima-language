@@ -1975,6 +1975,7 @@
     "ZMB_S1B_FLOODED_AREAS_(LUAPULA_2020-03)": "ZMB S1B Zones inondées (Luapula 2020-03)",
     "seawetra:AIS_POLYGONS_2018_summer_10": "AIS Polygons mmsi 2018 - Été (>10 nœuds)",
     "seawetra:AIS_POLYGONS_2018_summer_leg_0": "Étape AIS Polygons 2018 - Été",
+    "seawetra:AIS_POLYGONS_2018_summer_leg_25": "Étape AIS Polygons 2018 - Été (>25 nœuds)",
     "seawetra:AIS_POLYGONS_2019_summer_0": "AIS Polygons mmsi 2019 - Été",
     "seawetra:AIS_POLYGONS_2020_winter_10": "AIS Polygones mmsi 2020 - Hiver (>10 nœuds)"
   },
