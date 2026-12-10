@@ -1969,7 +1969,10 @@
     "WEATHER_STATIONS_MOZAMBIQUE": "Stazioni meteorologiche Mozambico",
     "WORLD_POPULATION_(GPV_V4_-_2015)": "Popolazione mondiale (GPV v4 - 2015)",
     "WRF_CARIBBEAN": "WRF Caraibi",
-    "ZMB_S1B_FLOODED_AREAS_(LUAPULA_2020-03)": "Aree allagate ZMB S1B (Luapula, marzo 2020)"
+    "ZMB_S1B_FLOODED_AREAS_(LUAPULA_2020-03)": "Aree allagate ZMB S1B (Luapula, marzo 2020)",
+    "seawetra:AIS_POLYGONS_2018_summer_10": "AIS Polygons mmsi 2018 - Estate (>10 nodi)",
+    "seawetra:AIS_POLYGONS_2019_summer_0": "AIS Polygons mmsi 2019 - Estate",
+    "seawetra:AIS_POLYGONS_2020_winter_10": "AIS Polygons mmsi 2020 - Inverno (>10 nodi)"
   },
   "LIGHTNING_POTENTIAL_INDEX": "Indice di potenziale fulmineo",
   "LOGS": {

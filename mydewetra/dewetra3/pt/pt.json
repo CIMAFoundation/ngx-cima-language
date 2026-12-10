@@ -1969,7 +1969,10 @@
     "WEATHER_STATIONS_MOZAMBIQUE": "Estações meteorológicas Moçambique",
     "WORLD_POPULATION_(GPV_V4_-_2015)": "World Population (GPV v4 - 2015)",
     "WRF_CARIBBEAN": "WRF Caribe",
-    "ZMB_S1B_FLOODED_AREAS_(LUAPULA_2020-03)": "ZMB S1B Áreas inundadas (Luapula 2020-03)"
+    "ZMB_S1B_FLOODED_AREAS_(LUAPULA_2020-03)": "ZMB S1B Áreas inundadas (Luapula 2020-03)",
+    "seawetra:AIS_POLYGONS_2018_summer_10": "AIS Polygons mmsi 2018 - Verão (>10 nós)",
+    "seawetra:AIS_POLYGONS_2019_summer_0": "AIS Polygons mmsi 2019 - Verão",
+    "seawetra:AIS_POLYGONS_2020_winter_10": "AIS Polygons mmsi 2020 - Inverno (>10 nós)"
   },
   "LIGHTNING_POTENTIAL_INDEX": "Índice de potencial de relâmpago",
   "LOGS": {
