@@ -2308,6 +2308,17 @@
     "WIND_UNAVAILABLE": "Animated wind not available: showing the colored field only."
   },
   "METEO-VIGILANCE_AREA": "Meteo-Vigilance Area",
+  "METEOMONT": {
+    "CONDIMETEO": "Weather conditions",
+    "DT": "Observation date",
+    "HN": "New snow (HN)",
+    "HNEVE": "Snow depth",
+    "HS": "Snow depth (HS)",
+    "LOCALITA": "Location",
+    "QUOTA": "Elevation",
+    "RHO": "Snow density",
+    "SWE": "Snow water equivalent (SWE)"
+  },
   "MIN@": "Historical Min",
   "MIXED_LAYER_DEPTH": "Mixed layer depth",
   "MOCAMBIQUE.FLOODPROOFS.MULTIDETERMINISTIC": "FloodPROOFS Moçambique, multideterministico",

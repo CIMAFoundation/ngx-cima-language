@@ -2308,6 +2308,17 @@
     "WIND_UNAVAILABLE": "Viento animado no disponible: solo se muestra el campo coloreado."
   },
   "METEO-VIGILANCE_AREA": "Área de vigilancia meteorológica",
+  "METEOMONT": {
+    "CONDIMETEO": "Condiciones meteorológicas",
+    "DT": "Fecha de observación",
+    "HN": "Nieve nueva (HN)",
+    "HNEVE": "Profundidad de nieve",
+    "HS": "Profundidad de nieve (HS)",
+    "LOCALITA": "Ubicación",
+    "QUOTA": "Elevación",
+    "RHO": "Densidad de nieve",
+    "SWE": "Equivalente de agua de nieve (SWE)"
+  },
   "MIN@": "Mín",
   "MIXED_LAYER_DEPTH": "Profundidad de capa mixta",
   "MOCAMBIQUE.FLOODPROOFS.MULTIDETERMINISTIC": "FloodProofs Mozambique, multideterminista",

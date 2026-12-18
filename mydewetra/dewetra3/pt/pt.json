@@ -2308,6 +2308,17 @@
     "WIND_UNAVAILABLE": "Vento animado indisponível: apenas o campo colorido é apresentado."
   },
   "METEO-VIGILANCE_AREA": "Área de Vigilância Meteorológica",
+  "METEOMONT": {
+    "CONDIMETEO": "Condições meteorológicas",
+    "DT": "Data da observação",
+    "HN": "Neve fresca (HN)",
+    "HNEVE": "Altura da neve",
+    "HS": "Altura da neve no solo (HS)",
+    "LOCALITA": "Localidade",
+    "QUOTA": "Altitude",
+    "RHO": "Densidade da neve",
+    "SWE": "Equivalente em água (SWE)"
+  },
   "MIN@": "Min",
   "MIXED_LAYER_DEPTH": "Profundidade de camada mista",
   "MOCAMBIQUE.FLOODPROOFS.MULTIDETERMINISTIC": "FloodProofs Moçambique, multideterminístico",

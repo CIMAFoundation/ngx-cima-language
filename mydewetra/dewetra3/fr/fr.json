@@ -2308,6 +2308,17 @@
     "WIND_UNAVAILABLE": "Vent animé indisponible : seul le champ coloré est affiché."
   },
   "METEO-VIGILANCE_AREA": "Zone de météorovigilance",
+  "METEOMONT": {
+    "CONDIMETEO": "Conditions météorologiques",
+    "DT": "Date d'observation",
+    "HN": "Neige fraîche (HN)",
+    "HNEVE": "Hauteur de neige",
+    "HS": "Hauteur de neige (HS)",
+    "LOCALITA": "Lieu",
+    "QUOTA": "Élévation",
+    "RHO": "Densité de neige",
+    "SWE": "Équivalent en eau de neige (SWE)"
+  },
   "MIN@": "Minimum",
   "MIXED_LAYER_DEPTH": "Profondeur de couche mixte",
   "MOCAMBIQUE.FLOODPROOFS.MULTIDETERMINISTIC": "FloodProofs Mozambique, multidéterministe",
